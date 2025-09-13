@@ -1,0 +1,41 @@
+.container {
+    position: relative;
+    height: 800px;
+    background: #f0f0f0;
+    padding: 20px;
+}
+
+.box {
+    width: 150px;
+    height: 100px;
+    margin: 20px;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.static {
+    background: red;
+    position: static;
+}
+
+.relative {
+    background: green;
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+
+.absolute {
+    background: blue;
+    position: absolute;
+    top: 60px;
+    left: 100px;
+}
+
+.fixed {
+    background: orange;
+    position: fixed;
+    top: 200px;
+    left: 200px;
+}
